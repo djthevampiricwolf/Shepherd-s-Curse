@@ -20,8 +20,7 @@ No JDK? Push this folder to a GitHub repo. The included workflow builds the jar
 Put the jar and Fabric API (for 26.3) in your `mods` folder. Needs Fabric Loader 0.20.1+.
 
 ## Try it
-- `/summon mimicsheep:mimic_sheep` or use the Mimic Sheep Spawn Egg
-  (find it by searching in the creative inventory).
+- `/summon mimicsheep:mimic_sheep
 - `/time set day`, then `/time set night` to transform it (it wakes as night *falls*, so
   setting night while it is already night does nothing). `/time set day` turns it back.
   With several mimics near you, only one random one wakes.
