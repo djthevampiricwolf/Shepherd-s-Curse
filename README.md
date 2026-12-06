@@ -1,3 +1,6 @@
+⚠️ Spoiler Warning: Browsing the src/main/resources/assets/ folders will reveal the nighttime creature textures! Download the mod on CurseForge (https://www.google.com/url?sa=i&source=web&rct=j&url=https://www.curseforge.com/minecraft/mc-mods/shepherds-curse?googsrc%3Dai-uk&ved=2ahUKEwi51uirvr-YAxVpS0EAHRwSLVkQy_kOegYIAggOEAY&opi=89978449&cd&psig=AOvVaw2yeEFgecGXR09ppH0PLYNb&ust=1796670775042000) to experience it blind.
+
+
 # Mimic Sheep (Fabric, Minecraft 26.3)
 
 By day it is a normal-looking sheep. Each night one of them, near each player, becomes a giant
