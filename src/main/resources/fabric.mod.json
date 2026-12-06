@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "mimicsheep",
+	"version": "${version}",
+	"name": "Mimic Sheep",
+	"description": "A harmless-looking sheep. Until nightfall.",
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.mimic.MimicSheepMod"],
+		"client": ["dev.mimic.client.MimicSheepClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
