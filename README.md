@@ -3,7 +3,7 @@
 By day it is a normal-looking sheep. Each night one of them, near each player, becomes a giant
 black widow-style spider that shoots webs and bites. At sunrise it turns back.
 
-**Status: not yet compiled or play-tested.** Expect that the first build may need fixes.
+**Status: Play-tested. Works fine**
 
 ## Build
 1. Install JDK 25.
